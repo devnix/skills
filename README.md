@@ -6,6 +6,7 @@ Agent skills for [Claude Code](https://claude.com/claude-code) and compatible ag
 
 | Skill | Category | Description |
 |-------|----------|-------------|
+| [eds-calendar](productivity/eds-calendar) | productivity | Create, list, and verify calendar events and tasks on a Linux desktop through Evolution Data Server (Exchange/Outlook, Google, CalDAV accounts synced by GNOME). Needs `gir1.2-ecal-2.0` and `gir1.2-edataserver-1.2`. |
 | [todo](productivity/todo) | productivity | Personal tracker for open tasks and concerns (a mixed drawer for dev/system/life). One Markdown note per task in an Obsidian-friendly vault, with metadata frontmatter and an update log. |
 
 ## Install
